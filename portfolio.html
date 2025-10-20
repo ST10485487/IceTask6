@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio - Alex's Projects</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container header-content">
+            <div class="logo">
+                <h1>Alex's Portfolio</h1>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="portfolio.html" class="active">Portfolio</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="portfolio-hero">
+        <div class="container">
+            <h2>My Projects</h2>
+            <p>Explore my latest work in web development and design</p>
+        </div>
+    </section>
+
+    <!-- Portfolio Filter -->
+    <section id="portfolio-filter">
+        <div class="container">
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-filter="all">All Projects</button>
+                <button class="filter-btn" data-filter="web-app">Web Applications</button>
+                <button class="filter-btn" data-filter="responsive">Responsive Design</button>
+                <button class="filter-btn" data-filter="open-source">Open Source</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Grid -->
+    <section id="portfolio">
+        <div class="container">
+            <div class="projects-grid">
+                <!-- Project 1 -->
+                <div class="project-card" data-category="web-app">
+                    <div class="project-img">EcoTrack Dashboard</div>
+                    <div class="project-info">
+                        <h3>EcoTrack Sustainability Platform</h3>
+                        <p>A comprehensive web application that helps users track and reduce their carbon footprint through personalized recommendations and progress analytics.</p>
+                        <div class="project-tags">
+                            <span class="project-tag">React</span>
+                            <span class="project-tag">Node.js</span>
+                            <span class="project-tag">MongoDB</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="btn">Live Demo</a>
+                            <a href="#">GitHub</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="project-card" data-category="responsive">
+                    <div class="project-img">LocalEats Finder</div>
+                    <div class="project-info">
+                        <h3>LocalEats Restaurant Platform</h3>
+                        <p>A responsive web platform connecting users with local restaurants, featuring reviews, menus, and online reservation capabilities.</p>
+                        <div class="project-tags">
+                            <span class="project-tag">HTML5</span>
+                            <span class="project-tag">CSS3</span>
+                            <span class="project-tag">JavaScript</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="btn">Live Demo</a>
+                            <a href="#">GitHub</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="project-card" data-category="web-app open-source">
+                    <div class="project-img">Codeburg Library</div>
+                    <div class="project-info">
+                        <h3>Digital Library System</h3>
+                        <p>A community-focused digital library system with book recommendations, reading challenges, and social sharing features.</p>
+                        <div class="project-tags">
+                            <span class="project-tag">Vue.js</span>
+                            <span class="project-tag">Firebase</span>
+                            <span class="project-tag">Open Source</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="btn">Live Demo</a>
+                            <a href="#">GitHub</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 4 -->
+                <div class="project-card" data-category="responsive">
+                    <div class="project-img">Portfolio Template</div>
+                    <div class="project-info">
+                        <h3>Developer Portfolio Template</h3>
+                        <p>A fully responsive portfolio template designed for developers, featuring clean design and easy customization.</p>
+                        <div class="project-tags">
+                            <span class="project-tag">HTML5</span>
+                            <span class="project-tag">CSS3</span>
+                            <span class="project-tag">JavaScript</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="btn">Live Demo</a>
+                            <a href="#">GitHub</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 5 -->
+                <div class="project-card" data-category="open-source">
+                    <div class="project-img">Accessibility Tools</div>
+                    <div class="project-info">
+                        <h3>Web Accessibility Toolkit</h3>
+                        <p>An open-source collection of accessible web components and testing tools to improve website accessibility.</p>
+                        <div class="project-tags">
+                            <span class="project-tag">JavaScript</span>
+                            <span class="project-tag">WCAG 2.1</span>
+                            <span class="project-tag">Open Source</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="btn">Live Demo</a>
+                            <a href="#">GitHub</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 6 -->
+                <div class="project-card" data-category="web-app">
+                    <div class="project-img">Task Manager</div>
+                    <div class="project-info">
+                        <h3>Productivity Task Manager</h3>
+                        <p>A feature-rich task management application with drag-and-drop functionality, team collaboration, and progress tracking.</p>
+                        <div class="project-tags">
+                            <span class="project-tag">React</span>
+                            <span class="project-tag">Redux</span>
+                            <span class="project-tag">Express</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="btn">Live Demo</a>
+                            <a href="#">GitHub</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action -->
+    <section id="cta">
+        <div class="container text-center">
+            <h2>Ready to Start Your Project?</h2>
+            <p>Let's work together to bring your ideas to life</p>
+            <a href="contact.html" class="btn">Get In Touch</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container footer-content">
+            <p>Alex's Web Portfolio</p>
+            <div class="footer-links">
+                <a href="about.html">About</a>
+                <a href="portfolio.html">Portfolio</a>
+                <a href="contact.html">Contact</a>
+            </div>
+            <div class="copyright">
+                &copy; 2023 Alex's Web Portfolio. All rights reserved.
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
